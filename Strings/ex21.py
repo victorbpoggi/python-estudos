@@ -1,5 +1,5 @@
 #Leia uma frase e conte maiúsculas, minúsculas e pontuações(!,?, .) num único for.
-#  Depois, compare as maiúsculas com as minúsculas e, se tiver mais maiúsculas, mostre Mensagem em tom de grito.
+#  Depois, compare as maiúsculas com as minúsculas e, se tiver mais maiúsculas, mostre Mensagem em tom de grito .
 #Teste com "OI, TUDO BEM?!": 9 maiúsculas, 0 minúsculas, 3 pontuações e deve aparecer a mensagem de grito.
 frase = input("Digite uma frase: ")
 maiusculas = 0
