@@ -15,8 +15,7 @@ for c in frase:
 
 print(f"{maiusculas} maiúsculas, {minusculas} minúsculas, {pontuações} pontuações")
 if maiusculas > minusculas:
-    print(f"{frase.upper()}")
-elif maiusculas < minusculas:
-    print(f"{frase.lower()}")
+    print("Mensagem em tom de grito")
+
 
     

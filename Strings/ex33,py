@@ -1,0 +1,27 @@
+#Com "banana":
+
+#Descubra a primeira e a última letra 
+#Depois, num segundo laço, guarde as posições de cada uma delas em duas listas
+palavra = "banana"
+primeiro = palavra[0]
+ultimo = palavra[0]
+primeiros = []
+ultimos = []
+
+
+for i in range(len(palavra)):
+    if palavra[i] < primeiro:
+        primeiro = palavra[i]
+    if palavra[i] > ultimo:
+        ultimo = palavra[i]
+
+for i in range(len(palavra)):
+    if palavra[i] == primeiro:
+        primeiros.append(i)
+    if palavra[i] == ultimo:
+        ultimos.append(i)
+print(f"Primeira letra: {primeiro} (posições {primeiros})")
+print(f"última letra: {ultimo} (posições {ultimos})")
+
+
+
