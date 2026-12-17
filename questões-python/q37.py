@@ -20,20 +20,20 @@ m = [] #--> [[10.0, 20.0, 30.0, 40.0], [5.0, 15.0, 25.0, 35.0], [50.0, 50.0, 50.
 
 #somando linhas
 for i in range(3):
-    m_nova = []
+    linha = []
     soma_linha = 0
     for j in range(4):
         venda = float(input())
         soma_linha += venda
-        m_nova.append(venda)
-    m.append(m_nova)
-    print(f"Vendedor {i}: R$ {soma_linha}")
+        linha.append(venda)
+    m.append(linha)
+    print(f"Vendedor {i}: R$ {soma_linha:.2f}")
 
 #somando colundas
 for j in range(4):
     soma_coluna = 0
     for i in range(3):
         soma_coluna += m[i][j]
-    print(f"Semana {j}: R$ {soma_coluna}")
+    print(f"Semana {j}: R$ {soma_coluna:.2f}")
 
 

@@ -5,7 +5,7 @@
 #Soma de cada coluna, com a mesma m, mostre a soma de cada coluna:
 matriz = []
 for i in range(2):
-    linha = []
+    linha = []       #linha zera a cada volta do laço interno
     soma_linhas = 0
     for j in range(3):
         n = int(input())

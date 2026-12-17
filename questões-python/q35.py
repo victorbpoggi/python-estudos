@@ -2,9 +2,9 @@
 #Cria essa matriz no código e mostra os valores pedidos:
 #Mostre: a matriz inteira, a linha 1 inteira, e o número 60.
 m = [[10,20,30], [40,50,60]]
-#print(m)
-#print(m[1])
-#print(m[1][2])
+print(m)
+print(m[1])
+print(m[1][2])
 
 #Percorrer a matriz inteira
 #Com a mesma m, mostre todos os números, um por linha, com a posição:
