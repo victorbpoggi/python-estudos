@@ -13,7 +13,7 @@
 #Primeira linha: "Maiusculas: A - Minusculas: B - Digitos: C - Simbolos: D".
 #Segunda linha (condicional): "ALERTA: TOM DE GRITO" se a condição for satisfeita.
 #Exemplo de Entrada,Exemplo de Saída
-#PROMOCAO IMPERDIVEL! Ligue 9900!!,Maiusculas: 18 - Minusculas: 0 - Digitos: 4 - Simbolos: 3 ALERTA: TOM DE GRITO
+#PROMOCAO IMPERDIVEL! Ligue 9900!!,Maiusculas: 19 - Minusculas: 4 - Digitos: 4 - Simbolos: 3 ALERTA: TOM DE GRITO
 mensagem = input().strip()
 maiusculo = 0
 minusculo = 0
@@ -30,6 +30,6 @@ for c in mensagem:
         pass
     else:
         simbolos += 1
-print(f"Maiusculas: {maiusculo} - Minusculas: {minusculo} - Digitos: {digitos} - Simbolos: {simbolos} ")
+print(f"Maiusculas: {maiusculo} - Minusculas: {minusculo} - Digitos: {digitos} - Simbolos: {simbolos}")
 if maiusculo > minusculo:
     print("ALERTA: TOM DE GRITO")
