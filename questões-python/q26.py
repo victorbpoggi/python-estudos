@@ -20,5 +20,6 @@
 
 codigo = input().upper()
 c_correto = input().upper()
+## Reconstrução por fatiamento sem usar replace()
 codigo_corrigido = c_correto + codigo[1:]
 print(f"Categoria: {codigo[:3]} ID: {codigo[4:8]} Invertido: {codigo[::-1]} Codigo Corrigido: {codigo_corrigido}")
