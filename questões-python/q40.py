@@ -26,6 +26,7 @@ v = int(input())
 for i in range(v):
     linha = []
     tipo = int(input())
+    tipos.append(tipo)
     if tipo == 1 or tipo == 2:
         for j in range(5):
             litros = int(input())
@@ -35,7 +36,6 @@ for i in range(v):
         for j in range(5):
             linha.append(0)
     matriz.append(linha)
-    tipos.append(tipo)
 
 for i in range(2):
     total_litros = 0
