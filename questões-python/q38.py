@@ -18,7 +18,7 @@ for i in range(4):
         print(f"Setor {i}: Media {media:.2f} - IDEAL")
     else:
         print(f"Setor {i}: Media {media:.2f} - ENCHARCADO")
-
+## Soma da diagonal principal (i == j)
 diagonal = 0
 for i in range(4):
     diagonal = diagonal + matriz[i][i]
