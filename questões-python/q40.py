@@ -37,13 +37,13 @@ for i in range(v):
             linha.append(0)
     matriz.append(linha)
 
-for i in range(2):
+for i in range(v):
     total_litros = 0
     for j in range(5):
         total_litros += matriz[i][j]
     print(f"Veiculo {i}: Total {total_litros} litros")
-    if tipos[i] and total_litros > 500:
-        print("ALERTA DE CONSUMO")
+    if tipos[i] == 1 and total_litros > 500:
+        print("ALERTA: ALTO CONSUMO")
 
 
 
