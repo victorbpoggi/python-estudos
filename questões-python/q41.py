@@ -19,5 +19,5 @@ def calcular_conta(kwh, tarifa):
 
 consumo = float(input())
 valor_tarifa = float(input())
-print(f"Valor final da Conta: {calcular_conta(consumo, valor_tarifa):.2f}")
+print(f"Valor final da Conta: R$ {calcular_conta(consumo, valor_tarifa):.2f}")
 
